@@ -58,6 +58,13 @@ jobs:
         ringpm install ringqt6
         ls ring/extensions/ringqt6
 
+    # Make sure the shell scripts use LF line endings (CRLF causes: /bin/bash^M: bad interpreter)
+    - name: Fix line endings of RingQt6 scripts
+      run: |
+        for f in ring/extensions/ringqt6/*.sh; do
+          tr -d '\r' < "$f" > "$f.tmp" && cat "$f.tmp" > "$f" && rm "$f.tmp"
+        done
+
     - name: RingQt6 (Core) - Install Qt 6 dependencies
       id: ringqt6core_deps
       if: ${{ !cancelled() && steps.ringqt6pkg.outcome == 'success' }}
