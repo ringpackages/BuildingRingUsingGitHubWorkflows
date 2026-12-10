@@ -95,5 +95,5 @@ jobs:
     - name: Upload release
       uses: actions/upload-artifact@v7
       with:
-        path: ring-ubuntu.zip
+        path: ring-ubuntu-release.zip
         archive: false

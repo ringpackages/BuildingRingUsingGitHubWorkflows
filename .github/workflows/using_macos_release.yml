@@ -144,5 +144,5 @@ jobs:
     - name: Upload release
       uses: actions/upload-artifact@v7
       with:
-        path: ring-macos.zip
+        path: ring-macos-release.zip
         archive: false
