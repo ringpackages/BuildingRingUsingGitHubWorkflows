@@ -123,8 +123,8 @@ jobs:
     - name: Create release file
       run: |
         cd dist
-        zip -r -y -q ../ring-macos.zip README.TXT ring
-        ls -lh ../ring-macos.zip
+        zip -r -y -q ../ring-macos-release.zip README.TXT ring
+        ls -lh ../ring-macos-release.zip
 
     - name: Ring Tests 
       run: |

@@ -74,8 +74,8 @@ jobs:
     - name: Create release file
       run: |
         cd dist
-        zip -r -q ../ring-ubuntu.zip README.TXT ring
-        ls -lh ../ring-ubuntu.zip
+        zip -r -q ../ring-ubuntu-release.zip README.TXT ring
+        ls -lh ../ring-ubuntu-release.zip
 
     - name: Ring Tests 
       run: |
