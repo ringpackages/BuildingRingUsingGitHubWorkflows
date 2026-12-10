@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - '**.ring'
       - '.github/workflows/using_ubuntu_release.yml'
       - 'release/ubuntu/**'
 

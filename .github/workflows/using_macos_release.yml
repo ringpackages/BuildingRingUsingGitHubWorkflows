@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - '**.ring'
       - '.github/workflows/using_macos_release.yml'
       - 'release/macos/**'
 

@@ -6,7 +6,6 @@ on:
     paths:
       - '**.c'
       - '**.h'
-      - '**.ring'
       - '.github/workflows/using_ubuntu.yml'
 
 jobs:
